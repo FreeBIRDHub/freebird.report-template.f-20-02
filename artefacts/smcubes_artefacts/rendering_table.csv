@@ -1,0 +1,2 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_20.02,Geographical breakdown of liabilities by location of the activities,F_20.02,Geographical breakdown of liabilities by location of the activities,False,False,False,2026-03-01,9999-12-31
